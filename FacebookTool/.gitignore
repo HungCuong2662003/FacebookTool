@@ -1,0 +1,15 @@
+.env
+storage_state.json
+*.json
+!sources/member-scraper/package.json
+!sources/member-scraper/tsconfig.json
+*.csv
+runs/
+__pycache__/
+.venv/
+data/
+chrome.exe
+build/
+dist/
+release/
+*.spec
